@@ -2,17 +2,17 @@
 class Wado < Formula
   desc "Command line tool to manage WildFly containers"
   homepage "https://github.com/hpehl/wado"
-  version "0.6.11"
+  version "0.6.12"
   license "Apache-2.0"
 
   on_arm do
-    url "https://github.com/hpehl/wado/releases/download/v0.6.11/wado-aarch64-apple-darwin.tar.gz"
-    sha256 "2c53f7b8f83bec85cad0a0875976b382736baedbfc2a7ff4693c5feb39bd8031"
+    url "https://github.com/hpehl/wado/releases/download/v0.6.12/wado-aarch64-apple-darwin.tar.gz"
+    sha256 "e467c11b5276a94570397ca496bc7c871ecb19ea76b3353440c83603ae7707a4"
   end
 
   on_intel do
-    url "https://github.com/hpehl/wado/releases/download/v0.6.11/wado-x86_64-apple-darwin.tar.gz"
-    sha256 "b7bc0307b017b42df2948ec7273b3c0e1098f1fe45ed6b8eea2ba7cb9f4d0f4e"
+    url "https://github.com/hpehl/wado/releases/download/v0.6.12/wado-x86_64-apple-darwin.tar.gz"
+    sha256 "b423cc59bf4aba055d6508b2c733fe2e6945060f9de94d31c9001890a9e77cf2"
   end
 
   def install
