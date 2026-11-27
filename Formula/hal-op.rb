@@ -2,9 +2,9 @@
 class HalOp < Formula
   desc "Standalone server for halOP, the HAL management console for WildFly"
   homepage "https://hal.github.io/foundation/"
-  url "https://github.com/hal/foundation/releases/download/v0.6.6/hal-op-0.6.6-macos"
-  version "0.6.6"
-  sha256 "70feb699ff53fc09ba6f9d9d80c8bc3a111452bd78a41050b65367a305841db9"
+  url "https://github.com/hal/foundation/releases/download/v0.6.7/hal-op-0.6.7-macos"
+  version "0.6.7"
+  sha256 "f835176c24da7081ce7a370209767886d444bb987988b6bd1a36f8f5f8849322"
   license "Apache-2.0"
 
   depends_on arch: :arm64
